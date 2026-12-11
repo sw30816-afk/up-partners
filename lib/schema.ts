@@ -1,6 +1,6 @@
 import { FAQS } from './faq'
 
-export const SITE_URL = 'https://up-partners.vercel.app'
+export const SITE_URL = 'https://uppartners.co.kr'
 export const SITE_NAME = '업파트너스'
 export const SITE_DESCRIPTION =
   '국세·지방세 체납과 금융 연체가 없는 정상 사업자를 위한 정책자금 컨설팅. 매출·업력·기존 대출 현황을 확인하고 지금 검토할 수 있는 자금 방향과 준비 순서를 안내합니다.'
