@@ -51,6 +51,7 @@ export const metadata: Metadata = {
   },
   category: 'business',
     verification: {
+      google: 'v0eH-nC4Ja6ZR36uf4yhOjmUQyiTon6GTLtPCRpM1TI',
     other: {
       'naver-site-verification': 'f06d462755ef4afaea307845b9cdf2a9bbb4b5ea',
     },
