@@ -50,6 +50,11 @@ export const metadata: Metadata = {
     images: ['/og-image.png'],
   },
   category: 'business',
+    verification: {
+    other: {
+      'naver-site-verification': 'f06d462755ef4afaea307845b9cdf2a9bbb4b5ea',
+    },
+  },
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
