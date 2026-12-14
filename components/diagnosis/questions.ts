@@ -47,9 +47,9 @@ export const QUESTIONS: Question[] = [
     id: 'delinquency',
     title: '국세·지방세 체납 또는 금융기관 연체가 있으신가요?',
     description:
-      '정책자금은 대부분 국세·지방세 체납과 금융기관 연체가 없는 사업자를 대상으로 합니다. 답변은 저장되지 않습니다.',
+      '정책자금은 대부분 체납·연체가 없는 사업자를 대상으로 하지만, 지금 조건이 달라도 1년 사업 성장 컨설팅으로 신용·재무 정비부터 함께 준비할 수 있습니다. 답변은 저장되지 않습니다.',
     options: [
-      { value: 'none', label: '체납 · 연체 없음', hint: '정상 사업자' },
+      { value: 'none', label: '체납 · 연체 없음' },
       { value: 'resolved', label: '과거 이력은 있으나 현재는 해소', hint: '완납 · 연체 정리 완료' },
       { value: 'tax', label: '국세 · 지방세 체납 있음' },
       { value: 'loan', label: '금융기관 연체 있음' },
@@ -114,7 +114,7 @@ export type Track = { org: string; program: string; why: string }
 export type PrepStep = { title: string; body: string }
 
 /**
- * 정상 사업자(체납·연체 없음 또는 해소) 응답에 대해 업력·매출·희망 분야로
+ * 체납·연체 없음 또는 해소 응답에 대해 업력·매출·희망 분야로
  * 검토 우선순위를 나눈 자금 창구입니다. 실제 대상 여부는 공고별 요건으로 확인합니다.
  */
 export function recommendedTracks(a: Answers): Track[] {

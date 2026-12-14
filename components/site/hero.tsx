@@ -5,7 +5,7 @@ const CHECK_ITEMS = [
   { label: '사업자 유형', value: '개인 · 법인' },
   { label: '운영기간', value: '업력 확인' },
   { label: '연매출 범위', value: '매출 규모' },
-  { label: '체납 · 연체 여부', value: '정상 사업자' },
+  { label: '컨설팅 방향', value: '자금 · 성장 맞춤 설계' },
   { label: '기존 대출 규모', value: '현재 상황' },
   { label: '희망 상담 분야', value: '관심 분야' },
 ]
@@ -16,7 +16,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl gap-12 px-5 pt-14 pb-16 md:pt-20 md:pb-24 lg:grid-cols-[1.15fr_1fr] lg:items-center">
         <div className="flex flex-col gap-6">
           <p className="w-fit rounded-full border border-navy-foreground/20 px-3 py-1 text-xs font-medium text-navy-foreground/80">
-            정상 사업자 정책자금 컨설팅
+            사업자 맞춤 정책자금 · 성장 컨설팅
           </p>
           <h1 className="text-balance text-4xl leading-tight font-bold tracking-tight md:text-5xl md:leading-tight">
             정책자금, 신청 전에{' '}
@@ -25,8 +25,8 @@ export function Hero() {
             확인하세요.
           </h1>
           <p className="max-w-xl text-pretty text-base leading-relaxed text-navy-foreground/75 md:text-lg">
-            국세·지방세 체납과 금융 연체가 없는 정상 사업자라면, 매출·업력·기존 대출 현황에 따라 지금 준비할 수 있는 자금이
-            달라집니다. 어디서부터 손대야 할지 함께 정리합니다.
+            지금 당장 자금이 필요하든 조건을 먼저 만들어 가야 하든, 현재 매출·업력·신용 상태에 맞춰 지금 가능한 자금과
+            1년 사업 성장 컨설팅 순서를 함께 설계합니다.
           </p>
           <div className="flex flex-col items-start gap-4">
             <Link

@@ -3,7 +3,7 @@ import { FAQS } from './faq'
 export const SITE_URL = 'https://www.uppartners.co.kr' 
 export const SITE_NAME = '업파트너스'
 export const SITE_DESCRIPTION =
-  '국세·지방세 체납과 금융 연체가 없는 정상 사업자를 위한 정책자금 컨설팅. 매출·업력·기존 대출 현황을 확인하고 지금 검토할 수 있는 자금 방향과 준비 순서를 안내합니다.'
+  '지금 당장 자금이 필요하든 조건을 먼저 만들어 가야 하든, 현재 매출·업력·신용 상태에 맞춰 지금 가능한 자금과 1년 사업 성장 컨설팅 순서를 함께 설계합니다.'
 
 /** Company-level structured data. Rendered once from the root layout. */
 export const organizationSchema = {
@@ -14,7 +14,7 @@ export const organizationSchema = {
   alternateName: 'UP PARTNERS',
   url: SITE_URL,
   description:
-    '정상 사업자를 위한 정책자금 컨설팅과 1년 사업 성장 컨설팅을 제공하는 민간 경영·정책자금 컨설팅 업체입니다.',
+    '사업자의 매출·업력·신용 상태에 맞춰 정책자금 컨설팅과 1년 사업 성장 컨설팅을 제공하는 민간 경영·정책자금 컨설팅 업체입니다.',
   telephone: '+82-10-3988-3321',
   email: 'smc3321@gmail.com',
   image: `${SITE_URL}/images/consulting-desk.png`,
@@ -29,7 +29,13 @@ export const organizationSchema = {
   areaServed: { '@type': 'Country', name: '대한민국' },
   serviceType: ['정책자금 컨설팅', '사업 성장 컨설팅', '기업인증 지원'],
   knowsLanguage: 'ko',
-  sameAs: ['https://pf.kakao.com/_UuumX'],
+  sameAs: [
+    'https://pf.kakao.com/_UuumX',
+    'https://www.instagram.com/up_partners_/',
+    'https://blog.naver.com/uprightpilates',
+    'https://blog.naver.com/up__partners',
+    'https://litt.ly/uppartners',
+  ],
 }
 
 /** Site-level data for search engines. Rendered once from the root layout. */

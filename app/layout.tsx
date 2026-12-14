@@ -8,7 +8,7 @@ import './globals.css'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `정상 사업자 정책자금 컨설팅 | ${SITE_NAME}`,
+    default: `사업자 맞춤 정책자금 · 성장 컨설팅 | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: 'ko_KR',
     url: '/',
     siteName: SITE_NAME,
-    title: `정상 사업자 정책자금 컨설팅 | ${SITE_NAME}`,
+    title: `사업자 맞춤 정책자금 · 성장 컨설팅 | ${SITE_NAME}`,
     description: SITE_DESCRIPTION,
     images: [
       {
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `정상 사업자 정책자금 컨설팅 | ${SITE_NAME}`,
+    title: `사업자 맞춤 정책자금 · 성장 컨설팅 | ${SITE_NAME}`,
     description: SITE_DESCRIPTION,
     images: ['/og-image.png'],
   },

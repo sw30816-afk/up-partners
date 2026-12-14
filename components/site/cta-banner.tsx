@@ -11,7 +11,7 @@ export function CtaBanner() {
             1분 사전진단으로 준비 방향부터 확인하세요
           </h2>
           <p className="text-sm leading-relaxed text-primary-foreground/80 md:text-base">
-            체납·연체 여부부터 매출·업력까지 6개 질문이면 충분합니다. 무료이며, 결과는 상담을 위한 참고 안내로
+            매출·업력·신용 상태까지 6개 질문이면 충분합니다. 무료이며, 결과는 상담을 위한 참고 안내로
             제공됩니다.
           </p>
         </div>
