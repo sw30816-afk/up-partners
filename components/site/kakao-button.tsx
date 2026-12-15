@@ -2,12 +2,21 @@ import { MessageCircle } from 'lucide-react'
 import { KAKAO_CHAT_URL } from '@/lib/contact'
 import { cn } from '@/lib/utils'
 
-export function KakaoButton({ className, label = '카카오톡 상담' }: { className?: string; label?: string }) {
+export function KakaoButton({
+  className,
+  label = '카카오톡 상담',
+  onClick,
+}: {
+  className?: string
+  label?: string
+  onClick?: () => void
+}) {
   return (
     <a
       href={KAKAO_CHAT_URL}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={onClick}
       className={cn(
         'inline-flex items-center justify-center gap-2 rounded-lg bg-kakao px-6 py-4 text-base font-semibold text-kakao-foreground transition-opacity hover:opacity-90',
         className,

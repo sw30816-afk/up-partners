@@ -240,6 +240,21 @@ export function prepSteps(a: Answers): PrepStep[] {
   return steps
 }
 
+/** 결과 화면과 상담 신청 요약에서 쓰는 질문별 짧은 이름입니다. */
+export const QUESTION_SHORT_LABELS: Record<QuestionId, string> = {
+  bizType: '사업자 유형',
+  period: '운영기간',
+  revenue: '연매출 범위',
+  delinquency: '체납 · 연체',
+  credit: '기존 대출 규모',
+  field: '희망 상담 분야',
+}
+
+/** 사전진단 응답을 화면 표시·전송에 함께 쓰는 { 이름, 답변 라벨 } 목록으로 만듭니다. */
+export function answerSummaryRows(a: Answers) {
+  return QUESTIONS.map((q) => ({ label: QUESTION_SHORT_LABELS[q.id], value: labelFor(q.id, a[q.id]) }))
+}
+
 /**
  * 상담에서 함께 살펴볼 내용입니다. 승인 가능성 평가가 아닌 참고 안내입니다.
  */

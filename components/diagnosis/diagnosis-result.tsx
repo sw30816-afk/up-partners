@@ -2,6 +2,7 @@ import { AlertTriangle, Check, CircleHelp, RotateCcw } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import {
   QUESTIONS,
+  QUESTION_SHORT_LABELS,
   delinquencyStatus,
   labelFor,
   prepSteps,
@@ -13,14 +14,7 @@ import {
 } from './questions'
 import { ConsultForm } from './consult-form'
 
-const SHORT_LABELS: Record<string, string> = {
-  bizType: '사업자 유형',
-  period: '운영기간',
-  revenue: '연매출 범위',
-  delinquency: '체납 · 연체',
-  credit: '기존 대출 규모',
-  field: '희망 상담 분야',
-}
+const SHORT_LABELS = QUESTION_SHORT_LABELS
 
 const STATUS: Record<
   DelinquencyStatus,
@@ -201,9 +195,7 @@ export function DiagnosisResult({ answers, onRestart }: { answers: Answers; onRe
         </ul>
       </section>
 
-      <ConsultForm
-        summary={QUESTIONS.map((q) => `${SHORT_LABELS[q.id]}: ${labelFor(q.id, answers[q.id])}`).join('\n')}
-      />
+      <ConsultForm answers={answers} />
     </div>
   )
 }
