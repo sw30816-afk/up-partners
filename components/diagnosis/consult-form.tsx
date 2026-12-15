@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState, type FormEvent } from 'react'
 import { Check, Copy, Mail, MessageSquare, ShieldCheck } from 'lucide-react'
 import { KakaoButton } from '@/components/site/kakao-button'
+import { fbqTrackOnce } from '@/lib/meta-pixel'
 
 const COMPANY_PHONE = '01039883321'
 const COMPANY_EMAIL = 'smc3321@gmail.com'
@@ -52,6 +53,21 @@ export function ConsultForm({ summary }: { summary?: string }) {
     setCopied(false)
     setDraft({ body: lines.join('\n'), hasSummary: includeSummary && Boolean(summary) })
     e.currentTarget.reset()
+
+    // 상담 신청이 접수되어 신청 내용이 만들어진 시점에 Meta 픽셀로 Lead를 한 번 보냅니다.
+    // 이름·연락처 같은 개인정보는 보내지 않고, 신청 종류만 함께 전달합니다.
+    fbqTrackOnce('consult_lead', 'Lead', {
+      content_name: 'consult_request',
+      content_category: summary ? '사전진단 후 상담 신청' : '상담 신청',
+    })
+  }
+
+  // 문자·메일로 실제 전송하거나 내용을 복사해 전달하러 가는 행동을 Contact로 집계합니다.
+  function trackContact(method: 'sms' | 'email' | 'copy') {
+    fbqTrackOnce('consult_contact', 'Contact', {
+      content_name: 'consult_send',
+      content_category: method,
+    })
   }
 
   async function handleCopy() {
@@ -64,6 +80,7 @@ export function ConsultForm({ summary }: { summary?: string }) {
       ok = copyFallback(draft.body)
     }
     setCopied(ok)
+    if (ok) trackContact('copy')
   }
 
   const inputClass =
@@ -93,6 +110,7 @@ export function ConsultForm({ summary }: { summary?: string }) {
           <div className="grid gap-3 sm:grid-cols-2">
             <a
               href={`sms:${COMPANY_PHONE}?body=${encodeURIComponent(draft.body)}`}
+              onClick={() => trackContact('sms')}
               className="flex items-center justify-center gap-2 rounded-lg bg-primary py-3.5 text-base font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               <MessageSquare className="size-4" aria-hidden="true" />
@@ -100,6 +118,7 @@ export function ConsultForm({ summary }: { summary?: string }) {
             </a>
             <a
               href={`mailto:${COMPANY_EMAIL}?subject=${encodeURIComponent('UP PARTNERS 상담 신청')}&body=${encodeURIComponent(draft.body)}`}
+              onClick={() => trackContact('email')}
               className="flex items-center justify-center gap-2 rounded-lg border border-navy-foreground/25 py-3.5 text-base font-semibold hover:bg-navy-foreground/10"
             >
               <Mail className="size-4" aria-hidden="true" />

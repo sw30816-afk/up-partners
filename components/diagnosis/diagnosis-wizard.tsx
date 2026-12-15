@@ -1,8 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, RotateCcw } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { fbqTrackOnce } from '@/lib/meta-pixel'
 import { QUESTIONS, type Answers } from './questions'
 import { DiagnosisResult } from './diagnosis-result'
 
@@ -10,6 +11,15 @@ export function DiagnosisWizard() {
   const [step, setStep] = useState(0)
   const [answers, setAnswers] = useState<Answers>({})
   const [done, setDone] = useState(false)
+
+  // 결과 화면이 처음 열릴 때 Meta 픽셀로 진단 완료(CompleteRegistration)를 한 번 보냅니다.
+  useEffect(() => {
+    if (!done) return
+    fbqTrackOnce('diagnosis_complete', 'CompleteRegistration', {
+      content_name: 'diagnosis_complete',
+      content_category: '정책자금 사전진단',
+    })
+  }, [done])
 
   const total = QUESTIONS.length
   const question = QUESTIONS[step]

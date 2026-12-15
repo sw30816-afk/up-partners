@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { KakaoFloatingButton } from '@/components/site/kakao-button'
 import { JsonLd } from '@/components/site/json-ld'
+import { MetaPixel } from '@/components/site/meta-pixel'
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, organizationSchema, websiteSchema } from '@/lib/schema'
 import './globals.css'
 
@@ -89,6 +90,7 @@ export default function RootLayout({
         <JsonLd data={websiteSchema} />
       </head>
       <body className="antialiased">
+        <MetaPixel />
         {children}
         <KakaoFloatingButton />
         {process.env.NODE_ENV === 'production' && <Analytics />}
