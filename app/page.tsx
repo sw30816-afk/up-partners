@@ -1,5 +1,6 @@
 import { SiteHeader } from '@/components/site/site-header'
 import { Hero } from '@/components/site/hero'
+import { Reveal } from '@/components/site/reveal'
 import { PainPoints } from '@/components/site/pain-points'
 import { PolicyFundService, GrowthConsulting } from '@/components/site/services'
 import { FinanceConsulting } from '@/components/site/finance-consulting'
@@ -19,16 +20,36 @@ export default function HomePage() {
       <SiteHeader />
       <main>
         <Hero />
-        <PainPoints />
-        <PolicyFundService />
-        <FinanceConsulting />
-        <GrowthConsulting />
-        <Certification />
-        <Team />
-        <Process />
-        <Pricing />
-        <Faq />
-        <CtaBanner />
+        <Reveal>
+          <PainPoints />
+        </Reveal>
+        <Reveal>
+          <PolicyFundService />
+        </Reveal>
+        <Reveal>
+          <FinanceConsulting />
+        </Reveal>
+        <Reveal>
+          <GrowthConsulting />
+        </Reveal>
+        <Reveal>
+          <Certification />
+        </Reveal>
+        <Reveal>
+          <Team />
+        </Reveal>
+        <Reveal>
+          <Process />
+        </Reveal>
+        <Reveal>
+          <Pricing />
+        </Reveal>
+        <Reveal>
+          <Faq />
+        </Reveal>
+        <Reveal>
+          <CtaBanner />
+        </Reveal>
       </main>
       <SiteFooter />
       <JsonLd data={faqSchema()} />

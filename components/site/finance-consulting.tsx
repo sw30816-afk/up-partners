@@ -40,7 +40,7 @@ export function FinanceConsulting() {
         </div>
         <ul className="mt-10 grid gap-4 md:grid-cols-3">
           {ITEMS.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="flex flex-col gap-3 rounded-xl border border-border bg-card p-6">
+            <li key={title} className="lift flex flex-col gap-3 rounded-xl border border-border bg-card p-6">
               <span className="flex size-11 items-center justify-center rounded-lg bg-accent">
                 <Icon className="size-5 text-primary" aria-hidden="true" />
               </span>

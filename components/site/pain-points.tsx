@@ -30,7 +30,7 @@ export function PainPoints() {
         />
         <ul className="mt-10 grid gap-4 md:grid-cols-3">
           {CONCERNS.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="flex flex-col gap-4 rounded-xl bg-card p-6 md:p-7">
+            <li key={title} className="lift flex flex-col gap-4 rounded-xl bg-card p-6 md:p-7">
               <span className="flex size-11 items-center justify-center rounded-lg bg-accent text-accent-foreground">
                 <Icon className="size-5" aria-hidden="true" />
               </span>

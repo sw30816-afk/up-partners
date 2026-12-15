@@ -28,7 +28,7 @@ export function PolicyFundService() {
         />
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {POLICY_FUND_ITEMS.map((item, i) => (
-            <li key={item.title} className="flex gap-5 rounded-xl border border-border p-6">
+            <li key={item.title} className="lift flex gap-5 rounded-xl border border-border p-6">
               <span className="text-sm font-bold text-primary tabular-nums">STEP {i + 1}</span>
               <div className="flex flex-col gap-2">
                 <h3 className="text-lg font-bold">{item.title}</h3>

@@ -20,7 +20,7 @@ export function Process() {
           {STEPS.map((step, i) => (
             <li
               key={step.title}
-              className="flex gap-4 rounded-xl border border-navy-foreground/15 p-5 md:flex-col md:gap-3"
+              className="lift lift-dark flex gap-4 rounded-xl border border-navy-foreground/15 p-5 md:flex-col md:gap-3"
             >
               <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
                 {i + 1}

@@ -20,7 +20,7 @@ export function Certification() {
         />
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {CERTS.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="flex flex-col gap-3 rounded-xl border border-border p-6">
+            <li key={title} className="lift flex flex-col gap-3 rounded-xl border border-border p-6">
               <Icon className="size-6 text-primary" aria-hidden="true" />
               <h3 className="text-base leading-snug font-bold">{title}</h3>
               <p className="text-sm leading-relaxed text-muted-foreground">{body}</p>

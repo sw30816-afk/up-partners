@@ -40,7 +40,7 @@ export function Pricing() {
             <li
               key={plan.name}
               className={cn(
-                'flex flex-col gap-6 rounded-2xl p-7 md:p-8',
+                'lift flex flex-col gap-6 rounded-2xl p-7 md:p-8',
                 plan.featured ? 'bg-navy text-navy-foreground' : 'border border-border bg-card',
               )}
             >

@@ -18,7 +18,7 @@ export function Team() {
         />
         <ul className="mt-10 grid gap-5 sm:grid-cols-2">
           {MEMBERS.map((m) => (
-            <li key={m.name} className="overflow-hidden rounded-2xl border border-border bg-card">
+            <li key={m.name} className="lift overflow-hidden rounded-2xl border border-border bg-card">
               <div className="relative aspect-[4/5] bg-muted">
                 <Image
                   src={m.src}
