@@ -3,10 +3,10 @@ import { Check } from 'lucide-react'
 import { SectionHeading } from './section-heading'
 
 const POLICY_FUND_ITEMS = [
-  { title: '사업 현황 진단', body: '매출 추이, 업력, 업종, 기존 대출 및 신용 상황을 함께 정리합니다.' },
-  { title: '검토 가능한 자금 방향 안내', body: '공고된 정책자금 중 현재 상황에서 살펴볼 만한 유형과 준비 순서를 안내합니다.' },
-  { title: '신청 준비 체크리스트', body: '필요 서류, 사업계획 정리 포인트, 일정 등 준비 항목을 정리해 드립니다.' },
-  { title: '보완 방향 제안', body: '지금 당장 어렵다면 무엇을 개선해야 다음 기회를 준비할 수 있는지 함께 찾습니다.' },
+  { title: '맞춤 자금 매칭표', body: '공고된 정책자금 중 현재 매출·업력·업종에 맞는 자금을 먼저 골라 비교표로 정리해 드립니다.' },
+  { title: '신청 절차·서류 체크리스트', body: '필요 서류, 접수 일정, 준비 순서를 체크리스트 한 장으로 정리해 드립니다.' },
+  { title: '사업계획서 작성 및 방향성 검토', body: '작성 방향과 목차를 안내하고, 직접 쓰신 사업계획서의 방향성을 검토해 드립니다. 대필은 하지 않습니다.' },
+  { title: '온라인·전화 대응', body: '전국 어디서나 전화·화상으로 궁금한 점을 한 번에 정리합니다. 추가 질문은 별도 피드백으로 진행합니다.' },
 ]
 
 const GROWTH_ITEMS = [
@@ -24,11 +24,11 @@ export function PolicyFundService() {
           id="policy-fund-title"
           eyebrow="정책자금 컨설팅"
           title="신청 전, 현재 상황에서 준비할 수 있는 자금을 함께 살펴봅니다"
-          description="자금 신청 가능 여부는 각 시행기관의 심사로 결정됩니다. 업파트너스는 그 전 단계에서 현황을 정리하고 준비 방향을 함께 설계합니다."
+          description="자금 신청 가능 여부는 각 시행기관의 심사로 결정됩니다. 업파트너스는 전국 온라인으로, 그 전 단계에서 현황을 정리하고 1회 패키지로 준비 방향을 함께 설계합니다."
         />
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {POLICY_FUND_ITEMS.map((item, i) => (
-            <li key={item.title} className="lift flex gap-5 rounded-xl border border-border p-6">
+            <li key={item.title} className="flex gap-5 rounded-xl border border-border p-6">
               <span className="text-sm font-bold text-primary tabular-nums">STEP {i + 1}</span>
               <div className="flex flex-col gap-2">
                 <h3 className="text-lg font-bold">{item.title}</h3>
@@ -58,9 +58,9 @@ export function GrowthConsulting() {
         <div className="flex flex-col gap-8">
           <SectionHeading
             id="growth-title"
-            eyebrow="1년 사업 성장 컨설팅"
+            eyebrow="1년 사업 성장 컨설팅 · 별도 옵션"
             title="한 번의 자금이 아니라, 1년의 성장 흐름을 함께 관리합니다"
-            description="자금 확보 이후에도 사업이 안정적으로 성장할 수 있도록 1년 동안 정기적으로 현황을 점검하고 다음 단계를 준비합니다."
+            description="정찰제 1회 패키지와는 별개로, 자금 확보 이후 사업이 안정적으로 성장할 수 있도록 1년 동안 정기적으로 현황을 점검하고 다음 단계를 준비하는 옵션입니다."
           />
           <ul className="flex flex-col gap-3">
             {GROWTH_ITEMS.map((item) => (

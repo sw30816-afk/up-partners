@@ -40,6 +40,9 @@ export default function DiagnosisPage() {
             <p className="text-pretty text-sm leading-relaxed text-muted-foreground md:text-base">
               현재 매출·업력·신용 상태에 따라 안내가 달라집니다. 응답 내용은 저장되지 않으며, 결과는 참고 안내입니다.
             </p>
+            <p className="w-fit rounded-lg bg-accent px-3.5 py-2 text-xs leading-relaxed font-medium text-accent-foreground md:text-sm">
+              1월 한정 이벤트 · 소상공인 정책자금 가이드 무료 3건 — 후기 작성 조건 · 적격 3조건 통과자 한정
+            </p>
           </div>
           <DiagnosisWizard />
         </div>

@@ -12,7 +12,7 @@ export function CtaBanner() {
           </h2>
           <p className="text-sm leading-relaxed text-primary-foreground/80 md:text-base">
             매출·업력·신용 상태까지 6개 질문이면 충분합니다. 무료이며, 결과는 상담을 위한 참고 안내로
-            제공됩니다.
+            제공됩니다. 전국 어디서나 온라인으로 진행합니다.
           </p>
         </div>
         <div className="flex w-full shrink-0 flex-col gap-3 md:w-auto">

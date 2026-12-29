@@ -19,7 +19,7 @@ export function SiteFooter() {
           <div className="flex flex-col gap-4">
             <Logo inverted />
             <p className="max-w-sm text-sm leading-relaxed text-navy-foreground/60">
-              정책자금 및 사업 성장 컨설팅을 제공하는 민간 컨설팅 업체입니다.
+              전국 온라인으로 정책자금·기업인증 컨설팅을 제공하는 민간 컨설팅 업체입니다.
             </p>
           </div>
           <nav aria-label="푸터 메뉴">
@@ -31,7 +31,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/#pricing" className="text-navy-foreground/80 hover:text-navy-foreground">
-                  진행 범위
+                  이용 요금
                 </Link>
               </li>
               <li>
@@ -69,6 +69,9 @@ export function SiteFooter() {
           <p className="font-semibold text-navy-foreground/80">고지 사항</p>
           <p className="mt-2">
             UP PARTNERS(업파트너스)는 정부기관, 공공기관 또는 정책자금 시행기관이 아닌 민간 컨설팅 업체입니다. 정책자금 및 기업인증의 심사·승인은 각 시행기관 및 인증기관이 결정하며, 당사는 승인 여부나 지원 금액을 보장하지 않습니다. 웹사이트의 사전진단 결과는 참고용 안내입니다.
+          </p>
+          <p className="mt-2">
+            모든 컨설팅 요금은 부가세 별도이며, 대리 접수와 사업계획서 대필은 진행하지 않습니다(본인 신청 원칙). 특허 출원 대리는 제휴 변리사를 연결해 드립니다.
           </p>
         </div>
 

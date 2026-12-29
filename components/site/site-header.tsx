@@ -12,7 +12,7 @@ const NAV_ITEMS = [
   { href: '/#certification', label: '기업인증 지원' },
   { href: '/#team', label: '대표 소개' },
   { href: '/#process', label: '진행절차' },
-  { href: '/#pricing', label: '진행 범위' },
+  { href: '/#pricing', label: '이용 요금' },
   { href: '/#faq', label: 'FAQ' },
 ]
 
